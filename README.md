@@ -7,7 +7,7 @@
  
 - 📄 Digital Products Creator
 - 💪 Gym Rat creating SaaS with AI
-- 🎓 Finished a Bachelor's Degree at the Technical University of Kosice
+- 🎓 Finished a Bachelor's Degree at the Technical University of Košice
 
 ### Projects I've built:
 
