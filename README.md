@@ -41,7 +41,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,astro,tailwind,nodejs,express,mongodb,supabase,firebase,figma,neovim,notion" />
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,astro,tailwind,python,docker,nodejs,express,postgresql,mongodb,aws,cloudflare,supabase,figma,vscode,notion" />
   </a>
 </p>
 <br/>
