@@ -3,7 +3,7 @@
 [![wakatime](https://wakatime.com/badge/user/4af64e01-8392-48a9-8d6f-cbb0451b4598.svg)](https://wakatime.com/@4af64e01-8392-48a9-8d6f-cbb0451b4598)
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=MatejBendik)
 
-## 23 • Notion Lover 🤍 • Full-Stack Software Engineer 🌐 
+## 23 • Full-Stack Software Engineer and AI enthusiast 🌐 
  
 - 📄 Digital Products Creator
 - 💪 Gym Rat creating with AI
